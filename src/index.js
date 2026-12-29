@@ -123,6 +123,7 @@ function unCL(cnnumb, options) {
 				utils.centerArray(rnum_a, num_a, _num_a);
 				if (rnum_a.length > 0) utils.unshiftZero(rnum_a, digit);
 				maxdw = u;
+				dw = 0; // 大单位之后重新计位，避免前一组的百、千影响“十”前省略的“一”
 			} else {
 				if (_num_a.length == 0 && dw_s == chr) _num_a = [1];
 				utils.centerArray(num_a, _num_a);
